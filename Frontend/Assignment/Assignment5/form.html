@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2> Online Job Application Portal</h2>
+    <p>Apply for your dream job..!</p>
+    <hr>
+    <fieldset>
+        <legend>
+            1.Personal Information
+        </legend>
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your Name">
+        <br><br>
+        <label>Create Password:</label>
+        <input type="password" >
+        <br><br>
+        <label>Email Address:</label>
+        <input type="email" placeholder="abc@gmail.com">
+        <br><br>
+        <label>Mobile Number:</label>
+        <input type="tel" maxlength="10" placeholder="10-Digit Mobile NUmber">
+        <br><br>
+        <label>Age</label>
+        <input type="number">
+        <br><br>
+        <label>Date of Birth:</label>
+        <input type="date">
+        <br><br>
+        <label>Gender:</label>
+        <input type="radio">Male
+        <input type="radio">Female
+        <input type="radio">Other
+        <br><br>
+        <label>Current Address:</label><br>
+        <textarea placeholder="Enter Your Address..."></textarea>
+        <br><br>
+        <label>Profile Photograph:</label>
+        <input type="file">
+        <br><br>
+        <label>Portfolio Website</label>
+        <input type="url" placeholder="https://example.com">
+        <br><br>
+    </fieldset>
+    <br><br>
+    <fieldset>
+        <legend>
+            2.Educational Background
+        </legend>
+        <label>Higher Qualification:</label>
+        <select value="">
+        <option value="" selected disabled>
+            -- Select Qualification --
+        </option>
+        <option value="BE">BE</option>
+        <option value="ME">ME</option>
+        <option value="SSC">SSC</option>
+        <option value="HSC">HSC</option>
+        </select>
+        <br><br>
+        <label>College Name:</label>
+        <input type="text" placeholder="Enter College Name">
+        <br><br>
+        <label>Graduation Month:</label>
+        <input type="month">
+        <br><br>
+        <label>Preferred Internship Week:</label>
+        <input type="week">
+        <br><br>
+        <label>Graduation Year:</label>
+        <input type="number">
+        <br><br>
+        <label>Certification Completed:</label><br><br>
+        <input type="checkbox">Java
+        <input type="checkbox">Python
+        <input type="checkbox">Web Development
+        <br><br>
+
+        <label>Preferred Interview Date:</label>
+        <input type="datetime-local">
+        <br><br>
+    </fieldset>
+    <br><br>
+
+    <fieldset>
+        <legend>3.Job Preferences</legend>
+        <label>Search Job Role:</label>
+        <input type="text" placeholder="Search Job Role...">
+        <br><br>
+        <label>Select Job role:</label>
+        <select value="">
+            <option>
+                Full Stack Developer
+            </option>
+            <option>
+                AI Engineer
+            </option>
+            <option>
+                Data Scientist
+            </option>
+        </select>
+        <br><br>
+        <label>Employment Type:</label><br><br>
+        <input type="radio">Full Time
+        <input type="radio">Part Time
+        <input type="radio">Internship
+        <br><br>
+
+        <label>Expected Monthly Salary(INR):</label>
+        <input type="number">
+        <br><br>
+
+        <label>prefered Interview Time:</label>
+        <input type="time">
+        <br><br>
+
+        <label>Preferred theme color:</label>
+        <input type="color">
+        <br><br>
+
+        <label>Coding Confidence(0-10):</label>
+        <input type="range">
+        <br><br>
+
+        <label>Linkedin Profile:</label>
+        <input type="url" placeholder="https://linkdin.com/in/user">
+        <br><br>
+
+    </fieldset>
+    <br><br>
+
+    <fieldset>
+        <legend>4.Technical Skills and Experience</legend>
+
+        <label>Years of Experience:</label>
+        <input type="number" placeholder="0">
+        <br><br>
+        <label>Preferred Technology:</label>
+        <input type="text">
+        <br><br>
+        <label>Technical Skills:</label>
+        <select name="" id="" multiple>
+            <option>HTML</option>
+            <option>CSS</option>
+            <option>Javascript</option>
+            <option>Java</option>
+        </select>
+        <br>
+        <p>Use Ctrl(Windows) or Command(Mac) to Select multiple skills.</p>
+        <label>Upload Resume(PDF only):</label>
+        <input type="file">
+        <br><br>
+
+        <label>Upload Certificates:</label>
+        <input type="file">
+        <br><br>
+
+        <label>Why Should we hire you?</label><br>
+        <textarea>describe your skills and strengths here...</textarea>
+    
+    </fieldset>
+    <br><br>
+    
+    <fieldset>
+        <legend>5.Skill Assesment and Application Status</legend>
+
+        <label>HTML skill level:</label>
+        <input type="range" style="accent-color:green;">
+        <br><br>
+
+        <label>Application Completion:</label>
+        <input type="range">
+        <br>
+        <p>Application Status:Ready for submission</p>
+        <br>
+        <input type="checkbox">I Confirm that the infromation provided is correct.
+    </fieldset>
+
+    <input type="submit" value="submit Application">
+    <input type="reset" value="Reset form">
+    <input type="submit" value="Help">
+    <input type="submit" value="Preview Application">
+    <hr>
+    <br>
+
+    <h1>Additional Examples</h1>
+    <br><br>
+
+    <fieldset>
+        <legend>
+            Search Available Jobs
+        </legend>
+
+        <label>Job title:</label>
+        <input type="text">
+        <input type="submit" value="Search Jobs">
+    </fieldset>
+    <br><br>
+
+    <fieldset>
+        <legend>Read-only and Disabled Fields</legend>
+        <label>Application ID:</label>
+        <input type="text" placeholder="JOB20261001">
+        <br><br>
+        <label>Company:</label>
+        <input type="text" placeholder="Example Company">
+        <br><br>
+        <input type="submit" value="Update Profile">
+    </fieldset>
+    <hr>
+    <p>Online Job Application Portal</p>
+    <p>HTML Forms Practice Assignment</p>
+</body>
+</html>
