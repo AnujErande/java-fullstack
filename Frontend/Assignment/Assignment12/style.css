@@ -38,7 +38,7 @@ button {
 .logo {
     display: flex;
     align-items: center;
-    gap: 11px;
+    gap: 12px;
 }
 
 .logo h2 {
