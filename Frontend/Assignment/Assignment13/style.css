@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgba(253, 248, 240, 1);
+}
+
+.nav {
+    max-width: 1100px;
+    margin: 10px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.pages {
+    display: flex;
+    gap: 30px;
+}
+
+.pages a {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    text-decoration: none;
+    color: #4a2c20;
+    font-size: 14px;
+}
+
+.nav button {
+    background-color: rgba(181, 77, 6, 1);
+    border-radius: 7px;
+    padding: 10px 18px;
+    border: none;
+    color: white;
+    font-size: 14px;
+}
+
+hr {
+    margin-top: 5px;
+    border: none;
+    height: 1px;
+    background-color: rgba(238, 222, 200, 1);
+}
+
+.nav img{
+    height: 39px;
+    width:223px
+}
