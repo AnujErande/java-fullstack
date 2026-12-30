@@ -13,10 +13,10 @@
             <h1>Dev-Portfolio</h1>
         </div>
         <div class="nav">
-            <a href="">Home</a>
-            <a href="">About</a>
-            <a href="">Skills</a>
-            <a href="">Projects</a>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
             <a href="">Contact</a>
         </div>
         <div>
@@ -24,7 +24,9 @@
         </div>
     </div>
 
-    <!--info-container-->
+    <!--Home Section-->
+    <section id="home">
+        <!--info-container-->
     <div class="main">
         <!--left-->
         <div class="info-container">
@@ -36,17 +38,142 @@
                 <button>Download Resume</button>
             </div>
             <div class="social-media-icons">
-                <img src="" alt="Facebook">
-                <img src="" alt="Linkedin">
-                <img src="" alt="instagram">
-                <img src="" alt="Be">
-                <img src="" alt="xyz">
+                <img  class="icon" src="./src/images/facebook.png" alt="Facebook">
+                <img  class="icon" src="./src/images/linkedin.png" alt="Linkedin">
+                <img  class="icon" src="./src/images/insta.png" alt="instagram">
+                <img  class="icon" src="./src/images/box.png" alt="">
+                <img  class="icon" src="./src/images/Be.png" alt="xyz">
             </div>
         </div>
         <!--right-->
-        <img src="./src/images/portfolio-image.png" alt="Portfolio-Image">
+        <img class="profile "src="./src/images/portfolio-image.png" alt="Portfolio-Image">
     </div>
 
+    </section>
+
+    <!--About section-->
+    <section id="about">
+        <div class="about-container">
+            <div>
+                <h1 class="heading">About Me</h1>
+            </div>
+            <div class="content">
+                <p>My journey into technology began with a curiosity for how things work under the hood. Currently, I am honing my technical skills as a student at Core2Web, where I immerse myself in the fundamentals of software engineering every day.</p><br>
+                <p>I focus on building robust, scalable web applications that solve real-world problems. My education has provided me with a strong foundation in logical thinking and problem-solving, which I apply to every line of code I write.</p><br>
+                <p>My ultimate goal is to evolve into a Senior Software Engineer, leading innovative projects and contributing to the global developer community through open-source collaborations and technical mentorship.</p>
+            </div>
+            <div class="footer">
+                <div>
+                    <h2><b>2 Y.</b></h2><br>
+                    <span>Experience</span>
+                </div>
+                <div>
+                    <h2><b>250+</b></h2><br>
+                    <span>Project Completed</span>
+                </div>
+                <div>
+                    <h2><b>58</b></h2><br>
+                    <span>Happy Client</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Skills section-->
+    <section id="skills">
+        <div class="skills-container">
+            <div class="heading">
+                <h2>Technical Skills</h2>
+                <p>These are the core technologies i used to bring ideas to life un the digital world</p>
+            </div>
+            <div class="skills-div">
+                <div>
+                    <img src="./src/images/skills/html.png">
+                    <span>HTML</span>
+                </div>
+                <div>
+                    <img src="./src/images/skills/css.png">
+                    <span>CSS</span>
+                </div>
+                <div>
+                    <img src="./src/images/skills/js.png">
+                    <span>Javascript</span>
+                </div>
+                <div>
+                    <img src="./src/images/skills/react.png">
+                    <span>React</span>
+                </div>
+                <div>
+                    <img src="./src/images/skills/git.png">
+                    <span>Git</span>
+                </div>
+                <div>
+                    <img src="./src/images/skills/github.png">
+                    <span>Github</span>
+                </div>
+
+         
+            </div>
+        </div>
+    </section>
+
+    <!--Projects section-->
+    <section id="project">
+        <div class="projects-container">
+            <div class="title">
+                <div><h2>Featured Projects</h2>
+                <p>A selection of my recent work as a developer student</p></div>
+                <div>
+                    <a href="#home">Explore all-></a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="card">
+                    <img src="./src/images/weather.png" height="200px" width="350px">
+                    <div class="content">
+                        <h2>Weather App</h2>
+                        <p>A real-time weather forecasting tool using OpenWeather API with detailed…</p>
+                        <div class="card-btn">
+                            <button>React</button>
+                            <button>Tailwind</button>
+                        </div>
+                        
+                        <button class="bottom">View Project</button>
+
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./src/images/task.png" height="200px" width="350px">
+                    <div class="content">
+                        <h2>Task Manager</h2>
+                        <p>A comprehensive productivity application with drag-and-drop…</p>
+                        <div class="card-btn">
+                            <button>Javascript</button>
+                            <button>css3</button>
+                        </div>
+                        
+                        <button class="bottom">View Project</button>
+
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="./src/images/code.png" height="200px" width="350px">
+                    <div class="content">
+                        <h2>Code Snipet Hub</h2>
+                        <p>A platform for developers to save and share reusable code fragments…</p>
+                        <div class="card-btn">
+                            <button>Node.js</button>
+                            <button>React</button>
+                        </div>
+                        
+                        <button class="bottom">View Project</button>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
     
 </body>
 </html>

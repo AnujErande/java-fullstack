@@ -42,9 +42,6 @@
 .identify{
     color:blue;
 }
-span{
-    color:blue;
-}
 
 .info-container{
     display:flex;
@@ -62,12 +59,130 @@ span{
     border:none;
 
 }
-img{
+.profile{
     margin-top:40px;
     height:420px;
     width:380px;
     border-radius: 20px;
 }
 .social-media-icons{
-    margin-top:15px;
+    display:flex;
+    margin-top:5px;
+    height:80px;
+    width:80px;
+    border-radius:5px;
+    padding:0;
 }
+
+/* ---------------------About Me------------------- */
+
+.about-container{
+    margin:100px;
+}
+.content{
+    margin-top:20px;
+}
+.footer{
+    margin-top:20px;
+    display:flex;
+    justify-content:space-between;
+}
+.footer div{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color:rgba(243, 243, 254, 0.8);
+    height:80px;
+    width:350px;
+    padding:15px;
+    border-radius:10px;
+}
+.footer span{
+    color:black;
+}
+
+/* ---------------------Skills------------------- */
+.skills-container{
+    margin:100px;
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+}
+.heading{
+    display: flex;
+    align-items: center;
+    flex-direction:column
+}
+.skills-div{
+    margin-top:20px;
+    display:flex;
+    gap:30px;
+}
+.skills-div div{
+    margin-top:5px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+.skills-div img{
+    height:60px;
+    width:60px;
+    border-radius:7px;
+
+}
+
+/* ---------------featured Projects------------------------- */
+#project{
+    background-color:rgba(243, 243, 254, 0.8);
+}
+.projects-container{
+    margin:100px;
+}
+
+.title{
+    display:flex;
+    justify-content:space-between;
+}
+
+.project-card{
+    margin-top:20px;
+    display:flex;
+    gap:20px;
+}
+.card{
+    height:380px;
+    background-color: white;
+    border-radius:10px;
+}
+.card img{
+    border-radius:10px;
+}
+.card content{
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+}
+.bottom{
+    margin-top:15px;
+    width:350px;
+    padding:5px;
+    background-color: blue;
+    color:white;
+    border:none;
+    border-radius:10px;
+
+}
+.card-btn{
+    margin-top:10px;
+    display:flex;
+    gap:5px;
+    justify-content:flex-start;
+}
+.card-btn button{
+    border:none;
+    border-radius: 3px;
+    padding:5px;
+}
+
