@@ -101,3 +101,10 @@ hr {
     border-radius: 50%;
     object-fit: cover;
 }
+
+.icon {
+    height:20px;
+    width:20px;
+    border-radius:2%;
+
+}   
